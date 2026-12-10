@@ -1,0 +1,10 @@
+{
+  "client_id": "https://danguibes.github.io/homobonus-site/consulta.json",
+  "client_name": "Homobonus",
+  "client_uri": "https://danguibes.github.io/homobonus-site/",
+  "redirect_uris": ["http://127.0.0.1:8791/volta"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp"
+}
